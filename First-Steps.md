@@ -1,7 +1,7 @@
 # The design
 The program is designed with a functional solution in mind: use functions to show information, not pointers nor references. As such, FCMD provides two things:
-- [FuncCommands](../API#FuncCommands)
-- [inputLoop](../API#inputLoop)
+- [FuncCommands](API#FuncCommands)
+- [inputLoop](API#inputLoop)
 
 The `inputLoop` function does what's written: it will continuously receive input. It provides two built-in commands: `help` and `exit`.
 - `help` - Displays all commands with their descriptions
@@ -44,4 +44,4 @@ Me: test2
 This is a test.
 Me: exit
 ```
-Note that the command `help` will also work here, since you defined the description with a [FuncDef](../API#FuncDef).
+Note that the command `help` will also work here, since you defined the description with a [FuncDef](API#FuncDef).
