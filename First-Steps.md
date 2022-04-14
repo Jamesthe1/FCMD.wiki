@@ -44,4 +44,4 @@ Me: test2
 This is a test.
 Me: exit
 ```
-Note that the command `help` will also work here, since you defined the description with a [FuncDef](API#FuncDef).
+Note that the command `help` will also work here, since you defined the description with a [FuncDef](API#FuncDef). FCMD also automatically handles quotes, meaning spaces are safe in them.
