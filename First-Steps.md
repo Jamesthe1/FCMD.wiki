@@ -9,7 +9,8 @@ The `inputLoop` function does what's written: it will continuously receive input
 
 # Your first program
 Here's a very basic implementation of FCMD.
-Example.fs:
+
+`Example.fs`:
 ```fsharp
 open FCMD.Command
 
